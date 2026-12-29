@@ -1,6 +1,10 @@
 # Pricing & Packages — Res Empire (AI Landlord)
 
+[⬅ Back to Main README](README.md) | [View Brochure](brochure.md)
+
 > **Founding Cohort Launch Rates** — limited slots. Regular prices apply after the first cohort.
+
+---
 
 ## 1. Structured Online Training
 - **Duration:** 8 weeks
@@ -8,6 +12,7 @@
 - **Format:** Guided online cohort (max 5–8 students)
 - **Launch Price:** ₦90,000
 - **Regular Price:** ₦95,000
+- **Curriculum:** [View 8-Week Curriculum](curriculum.md)
 
 **Includes:**
 - Core AI Content Creation + AI Automation curriculum
@@ -25,6 +30,7 @@
 - **Format:** Private one-on-one
 - **Launch Price:** ₦110,000
 - **Regular Price:** ₦150,000
+- **Curriculum:** [View 10-Week Curriculum](curriculum.md)
 
 **Includes everything in Structured Online, plus:**
 - 2 extra weeks
@@ -40,6 +46,7 @@
 - **Sessions:** 2 per week
 - **Format:** Physical sessions (limited slots, by arrangement)
 - **Price:** ₦170,000
+- **Curriculum:** [View 10-Week Curriculum](curriculum.md)
 
 > Physical training centre coming soon. Current in-person slots are arranged on a limited basis.
 
@@ -50,3 +57,5 @@
 - No refund after Week 2
 - Missed 1-on-1 session: reschedule once with 24hr notice; otherwise counts as used
 - Paid AI tools/subscriptions are student's responsibility
+
+👉 [Read full Terms & Conditions](terms.md) | [Check FAQ](faq.md) | [Get Started](start.md)

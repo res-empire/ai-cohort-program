@@ -1,6 +1,10 @@
 # Curriculum — Res Empire (AI Landlord)
 
+[⬅ Back to Main README](README.md) | [View Pricing](pricing.md)
+
 **Format:** 2 sessions/week (daytime or weekend, student's preference)
+
+---
 
 ## Core 8 Weeks (Structured Online & 1-on-1)
 
@@ -43,7 +47,9 @@
 - Pitching, pricing basics, client communication
 - Job/freelance readiness checklist
 
-## Weeks 9–10 (Private 1-on-1 Only)
+---
+
+## Weeks 9–10 (Private 1-on-1 & In-Person Only)
 - Advanced refinement
 - Mock client / interview simulation
 - Final portfolio polish
@@ -54,3 +60,5 @@
 ## Assessment & Certification
 - Practical assessment at Week 7
 - Certificate of completion from **Res Empire — AI Landlord**
+
+👉 [View Pricing](pricing.md) | [Read Terms](terms.md) | [FAQ](faq.md) | [Get Started](start.md)

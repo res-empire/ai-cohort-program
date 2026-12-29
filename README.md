@@ -50,4 +50,4 @@ We don't just teach tools — we help students build a **live, optimized portfol
 **Res Empire — AI Landlord**  
 WhatsApp: [+2348168481995]  
 TikTok: https://vm.tiktok.com/ZS9mrEQHy6gWW-mjCyc/  
-GitHub: https://github.com/res-empire
+GitHub: https://github.com/res-empire 
